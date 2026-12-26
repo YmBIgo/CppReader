@@ -82,6 +82,10 @@ clangdのパス、Cppのパス、compile_commands.json のディレクトリの�
 
 ## Release Notes
 
+#### 1.0.57
+
+fix ChatView key bug
+
 #### 1.0.56
 
 fix heavy ChatView problem

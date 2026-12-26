@@ -325,6 +325,7 @@ const ChatView: React.FC<ChatViewType> = ({
         {messages.slice(-100).map((message) =>
           message.type === "ask" || message.type === "say" ? (
             <div
+              key={message.time}
               style={{
                 display: "flex",
                 justifyContent: "flex-start",
@@ -341,6 +342,7 @@ const ChatView: React.FC<ChatViewType> = ({
             </div>
           ) : message.type === "error" ? (
             <div
+              key={message.time}
               style={{
                 display: "flex",
                 justifyContent: "flex-end",
@@ -361,6 +363,7 @@ const ChatView: React.FC<ChatViewType> = ({
             </div>
           ) : message.type === "mermaid" ? (
             <div
+              key={message.time}
               style={{
                 padding: "10px",
                 margin: "10px 0",
@@ -372,6 +375,7 @@ const ChatView: React.FC<ChatViewType> = ({
             </div>
           ) : (
             <div
+              key={message.time}
               style={{
                 display: "flex",
                 justifyContent: "flex-end",
